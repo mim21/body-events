@@ -1,0 +1,1344 @@
+{
+  "schema": "calcore.body-events-public/v1",
+  "generated_at": "2026-12-25T15:33:44.547925+00:00",
+  "count": 42,
+  "taxonomy_schema": [
+    {
+      "key": "modality",
+      "label": "סוג אירוע",
+      "kind": "closed",
+      "options": [
+        {
+          "value": "tantra",
+          "label": "Tantra"
+        },
+        {
+          "value": "cuddle",
+          "label": "Cuddle"
+        },
+        {
+          "value": "dance",
+          "label": "Dance"
+        },
+        {
+          "value": "workshop",
+          "label": "Workshop"
+        },
+        {
+          "value": "party",
+          "label": "Party"
+        },
+        {
+          "value": "lecture",
+          "label": "Lecture"
+        },
+        {
+          "value": "retreat",
+          "label": "Retreat"
+        },
+        {
+          "value": "bodywork",
+          "label": "Bodywork"
+        },
+        {
+          "value": "culture",
+          "label": "Culture"
+        },
+        {
+          "value": "social",
+          "label": "Social"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "key": "touch",
+      "label": "מגע",
+      "kind": "closed",
+      "options": [
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        },
+        {
+          "value": "none",
+          "label": "ללא מגע"
+        },
+        {
+          "value": "optional",
+          "label": "מגע אפשרי"
+        },
+        {
+          "value": "expected",
+          "label": "מגע כחלק מהפעילות"
+        },
+        {
+          "value": "central",
+          "label": "מבוסס מגע"
+        }
+      ]
+    },
+    {
+      "key": "sexuality",
+      "label": "מיניות",
+      "kind": "closed",
+      "options": [
+        {
+          "value": "none",
+          "label": "לא מיני"
+        },
+        {
+          "value": "sensual",
+          "label": "חושני"
+        },
+        {
+          "value": "erotic",
+          "label": "ארוטי"
+        },
+        {
+          "value": "sexual",
+          "label": "מיני"
+        }
+      ]
+    },
+    {
+      "key": "nudity",
+      "label": "עירום",
+      "kind": "closed",
+      "options": [
+        {
+          "value": "none",
+          "label": "ללא עירום"
+        },
+        {
+          "value": "possible",
+          "label": "עירום אפשרי"
+        },
+        {
+          "value": "expected",
+          "label": "עירום צפוי"
+        }
+      ]
+    },
+    {
+      "key": "relationship",
+      "label": "סוג קשר",
+      "kind": "closed",
+      "options": [
+        {
+          "value": "neutral",
+          "label": "ניטרלי לסוג קשר"
+        },
+        {
+          "value": "monogamy",
+          "label": "מונוגמי"
+        },
+        {
+          "value": "non-monogamy",
+          "label": "לא־מונוגמי / פולי"
+        },
+        {
+          "value": "mixed",
+          "label": "סוגי קשר מעורבים"
+        }
+      ]
+    }
+  ],
+  "open_axes": [
+    {
+      "key": "source",
+      "label": "מקור"
+    },
+    {
+      "key": "calendar",
+      "label": "יומן / ערוץ"
+    }
+  ],
+  "events": [
+    {
+      "id": "f57c2560307fe045d7626a299cd84640@merhav-bari",
+      "title": "מילה מיתר — תודעת עונג — ערב טנטרה זוגי",
+      "start": "2026-12-24T20:00:00+02:00",
+      "end": "2026-12-25T00:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב; כתובת מדויקת תימסר לנרשמים",
+      "description": "בהנחיית מילה מיתר\nארבע שעות לזוגות של משחקי מגע חושניים ותרגולי טנטרה לחיבור, אינטימיות ותקשורת. התרגול הוא בין בני הזוג בלבד וללא עירום.\nhttps://mim21.github.io/merhav-bari/#event-תודעת-עונג-ערב-טנטרה-זוגי-20261224-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%AA%D7%95%D7%93%D7%A2%D7%AA-%D7%A2%D7%95%D7%A0%D7%92-%D7%A2%D7%A8%D7%91-%D7%98%D7%A0%D7%98%D7%A8%D7%94-%D7%96%D7%95%D7%92%D7%99-20261224-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "sensual",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "9901e0a97bdcd0ba913d1d55779bb22d@merhav-bari",
+      "title": "קרן אייל מלמד — יותר מדי – ריטריט עירוני של כתיבה דרך הגוף",
+      "start": "2026-12-25T09:00:00+02:00",
+      "end": "2026-12-26T17:00:00+02:00",
+      "all_day": false,
+      "location": "סדנאות הבית, קיבוץ גלויות 45, תל אביב",
+      "description": "בהנחיית קרן אייל מלמד\nריטריט כתיבה בן יומיים המשלב גוף, נשימה, תנועה, שיטוט וזיכרונות ליצירת חומר כתוב חדש.\nhttps://mim21.github.io/intimi-beluz-events/#event-יותר-מדי-ריטריט-עירוני-של-כתיבה-דרך-הגוף-20261225-0900",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%95%D7%AA%D7%A8-%D7%9E%D7%93%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A2%D7%99%D7%A8%D7%95%D7%A0%D7%99-%D7%A9%D7%9C-%D7%9B%D7%AA%D7%99%D7%91%D7%94-%D7%93%D7%A8%D7%9A-%D7%94%D7%92%D7%95%D7%A3-20261225-0900",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "f95333d15081ac26665d0098924a4531@merhav-bari",
+      "title": "תמיר ארז ונירית שפירא — פשוט לאהוב – מקדש אינטימיות, חיבור ואהבה בטבע",
+      "start": "2026-12-25T11:00:00+02:00",
+      "end": "2026-12-25T16:30:00+02:00",
+      "all_day": false,
+      "location": "בורות לוץ, נחל אלות והר רמון · מצפה רמון",
+      "description": "בהנחיית תמיר ארז ונירית שפירא\nמסע מדברי בן יומיים המשלב אינטימיות, חיבור, תנועה ועבודה קבוצתית בטבע.\nhttps://mim21.github.io/intimi-beluz-events/#event-פשוט-לאהוב-מקדש-אינטימיות-חיבור-ואהבה-בטבע-20261225-1100",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A4%D7%A9%D7%95%D7%98-%D7%9C%D7%90%D7%94%D7%95%D7%91-%D7%9E%D7%A7%D7%93%D7%A9-%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%90%D7%94%D7%91%D7%94-%D7%91%D7%98%D7%91%D7%A2-20261225-1100",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "39c54785e7c571bd9f09cd9d12e7149c@merhav-bari",
+      "title": "סער וסשה — ריטריטון DeepContact — שישבת ביער המאכל",
+      "start": "2026-12-25T15:00:00+02:00",
+      "end": "2026-12-25T16:00:00+02:00",
+      "all_day": false,
+      "location": "יער המאכל · בית לחם הגלילית",
+      "description": "בהנחיית סער וסשה\nמחיר: 580₪ בהרשמה מוקדמת עד 17.11.2026 | 690₪ מחיר רגיל | הרשמה מוקדמת עד 17.11.2026\nריטריט מקוצר בן 25 שעות של DeepContact עם סשנים של תנועה מחברת, שיעורי טכניקה, ג׳אמים וחניכה בין מנוסים לחדשים. הלינה בסטודיו או בקמפינג, והמשתתפים מביאים אוכל מוכן וציוד לינה.\nhttps://mim21.github.io/merhav-bari/#event-ריטריטון-DeepContact-שישבת-ביער-המאכל-20261225-1500",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%D7%95%D7%9F-DeepContact-%D7%A9%D7%99%D7%A9%D7%91%D7%AA-%D7%91%D7%99%D7%A2%D7%A8-%D7%94%D7%9E%D7%90%D7%9B%D7%9C-20261225-1500",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "062a018e8b57b34f92957dbf89d96e27@merhav-bari",
+      "title": "חגית (מוהאנה) משאלי וגילי (סננד) אור ברקן — Winter Nights — מקדש טנטרי מונחה",
+      "start": "2026-12-25T19:30:00+02:00",
+      "end": "2026-12-26T00:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית חגית (מוהאנה) משאלי וגילי (סננד) אור ברקן\nמחיר: 290₪ ליחיד/ה עד 15.12.2026 | 550₪ לזוג עד 15.12.2026 | 340₪ ליחיד/ה מ-16.12.2026 | 620₪ לזוג מ-16.12.2026 | מחיר ליחיד/ה או לזוג; הרשמה ותשלום לאחר אישור המנחות\nמקדש טנטרי מונחה באיזון מגדרי לגילאי 35–55, עם תרגול נוכחות, מגע, עונג, הקשבה, גבולות והסכמה. עירום חלקי אפשרי מתוך בחירה.\nhttps://mim21.github.io/merhav-bari/#event-Winter-Nights-מקדש-טנטרי-מונחה-20261225-1930",
+      "url": "https://mim21.github.io/merhav-bari/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%D7%A9-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9E%D7%95%D7%A0%D7%97%D7%94-20261225-1930",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "possible",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "c4b1a9762939a85a5b779200fe10ec9e@merhav-bari",
+      "title": "יניב גולד (אוקאס) — Soft Play Party — מסיבת חנוכריסטמס",
+      "start": "2026-12-25T20:00:00+02:00",
+      "end": "2026-12-26T00:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית יניב גולד (אוקאס)\nמחיר: 170₪ לאישה במכירה מוקדמת | 300₪ לצמד אישה וגבר במכירה מוקדמת | מחירי מכירה מוקדמת; כל המחירים הסופיים בדף התשלום; גברים נרשמים לרשימת המתנה\nמסיבת חורף מונחית עם מוזיקה, תנועה ומגע רך אפשרי, בדגש על הקשבה, גבולות ובטיחות.\nhttps://mim21.github.io/merhav-bari/#event-Soft-Play-Party-מסיבת-חנוכריסטמס-20261225-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-Soft-Play-Party-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%97%D7%A0%D7%95%D7%9B%D7%A8%D7%99%D7%A1%D7%98%D7%9E%D7%A1-20261225-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "party"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "bc208c4a51f68c4c04afb6cfc7e633e5@merhav-bari",
+      "title": "לירי אוזן ובן נובק — רואה לתוכי – ריטריט יום זוגי",
+      "start": "2026-12-26T09:30:00+02:00",
+      "end": "2026-12-26T19:30:00+02:00",
+      "all_day": false,
+      "location": "תל אביב (המיקום המדויק יימסר לנרשמים)",
+      "description": "בהנחיית לירי אוזן ובן נובק\nריטריט יום לזוגות להעמקת התקשורת, הקרבה והמיניות באמצעות תרגולים, ריברסינג ושפות אהבה.\nhttps://mim21.github.io/intimi-beluz-events/#event-רואה-לתוכי-ריטריט-יום-זוגי-20261226-0930",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%95%D7%90%D7%94-%D7%9C%D7%AA%D7%95%D7%9B%D7%99-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%99%D7%95%D7%9D-%D7%96%D7%95%D7%92%D7%99-20261226-0930",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "0c69587bc8ffc899665af97a8600aaf5@merhav-bari",
+      "title": "גל — משחקי מגע Unfiltered — סדנת מגע חווייתית",
+      "start": "2026-12-26T16:00:00+02:00",
+      "end": "2026-12-26T22:30:00+02:00",
+      "all_day": false,
+      "location": "פרדס חנה כרכור; כתובת מדויקת תישלח לנרשמים",
+      "description": "בהנחיית גל\nמחיר: 360₪ ליחיד | 680₪ לזוג | קישור לתשלום נשלח לאחר שיחת טלפון; ההרשמה מותנית בשיחה מקדימה ובאיזון מגדרי\nשש וחצי שעות של תרגילי מגע, חיבור, גבולות, דמיון ומשחקיות, ליחידים ולזוגות, מתוך הסכמה ובחירה חופשית לאורך הסדנה.\nhttps://mim21.github.io/merhav-bari/#event-משחקי-מגע-Unfiltered-סדנת-מגע-חווייתית-20261226-1600",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A9%D7%97%D7%A7%D7%99-%D7%9E%D7%92%D7%A2-Unfiltered-%D7%A1%D7%93%D7%A0%D7%AA-%D7%9E%D7%92%D7%A2-%D7%97%D7%95%D7%95%D7%99%D7%99%D7%AA%D7%99%D7%AA-20261226-1600",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "581ced0feb4b5beaf4b08241e227dee8@merhav-bari",
+      "title": "אלונה סודרי — דייט זוגי במים – ואטסו, מגע וחיבור",
+      "start": "2026-12-26T18:00:00+02:00",
+      "end": "2026-12-26T20:30:00+02:00",
+      "all_day": false,
+      "location": "בריכה פרטית, מקורה ומחוממת ליד בנימינה",
+      "description": "בהנחיית אלונה סודרי\nסדנה זוגית בבריכה חמה המשלבת ואטסו, תרגילי מגע, תנועה ומיינדפולנס לחיבור ולהרפיה.\nhttps://mim21.github.io/intimi-beluz-events/#event-דייט-זוגי-במים-ואטסו-מגע-וחיבור-20261226-1800",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%93%D7%99%D7%99%D7%98-%D7%96%D7%95%D7%92%D7%99-%D7%91%D7%9E%D7%99%D7%9D-%D7%95%D7%90%D7%98%D7%A1%D7%95-%D7%9E%D7%92%D7%A2-%D7%95%D7%97%D7%99%D7%91%D7%95%D7%A8-20261226-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "19422a5b4cf561e2ff33cb48e6e25a85@merhav-bari",
+      "title": "טלי זמיר — Play Lab – מעבדת חקירה זוגית בעולמות הקינק",
+      "start": "2026-12-28T19:30:00+02:00",
+      "end": "2026-12-28T23:30:00+02:00",
+      "all_day": false,
+      "location": "מרחב אינטימי בתל אביב (המיקום המדויק יימסר לנרשמים)",
+      "description": "בהנחיית טלי זמיר\nסדנה לזוגות ולפרטנרים לתרגול תקשורת, הסכמה, גבולות ודינמיקות של שליטה והתמסרות.\nhttps://mim21.github.io/intimi-beluz-events/#event-Play-Lab-מעבדת-חקירה-זוגית-בעולמות-הקינק-20261228-1930",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-Play-Lab-%D7%9E%D7%A2%D7%91%D7%93%D7%AA-%D7%97%D7%A7%D7%99%D7%A8%D7%94-%D7%96%D7%95%D7%92%D7%99%D7%AA-%D7%91%D7%A2%D7%95%D7%9C%D7%9E%D7%95%D7%AA-%D7%94%D7%A7%D7%99%D7%A0%D7%A7-20261228-1930",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "d3bb88ade58506f3c33f9b252a7bab1c@merhav-bari",
+      "title": "אבישג מאיה זלוף — מסיבת כירבולים — לנשים בלבד — פרדס חנה",
+      "start": "2026-12-28T20:00:00+02:00",
+      "end": "2026-12-29T00:00:00+02:00",
+      "all_day": false,
+      "location": "פרדס חנה",
+      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-פרדס-חנה-20261228-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%9C%D7%91%D7%93-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20261228-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "social",
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "895d2c6e7c8b0a8977226c9a3502faf1@merhav-bari",
+      "title": "Liora Jerushalmi וצוות — כרבולב — מרחב מחבק לכרבולים ומגע",
+      "start": "2026-12-29T20:00:00+02:00",
+      "end": "2026-12-29T22:00:00+02:00",
+      "all_day": false,
+      "location": "בשבט · תל אביב",
+      "description": "בהנחיית Liora Jerushalmi וצוות\nמרחב מחבק לכרבולים ומגע, טקס קקאו ותנועה חופשית, לחגיגת שנה חדשה ומכורבלת. ההרשמה מראש ובאיזון מגדרי; גברים ללא איזון נכנסים לרשימת המתנה.\nhttps://mim21.github.io/merhav-bari/#event-כרבולב-מרחב-מחבק-לכרבולים-ומגע-20261229-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9B%D7%A8%D7%91%D7%95%D7%9C%D7%91-%D7%9E%D7%A8%D7%97%D7%91-%D7%9E%D7%97%D7%91%D7%A7-%D7%9C%D7%9B%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%9E%D7%92%D7%A2-20261229-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "cuddle"
+        ],
+        "touch": "central",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "931c8ddbe085801686074c55bb4c3e23@merhav-bari",
+      "title": "סער אוסטרייכר — ביי לריצוי — סדנת DeepContact",
+      "start": "2026-12-29T20:00:00+02:00",
+      "end": "2026-12-29T22:15:00+02:00",
+      "all_day": false,
+      "location": "אולפן למחול מנשה, סמוך לפרדס חנה",
+      "description": "בהנחיית סער אוסטרייכר\nמחיר: 95₪ מחיר מוקדם עד 17.12.2026 | 180₪ מחיר רגיל | מחיר מוקדם עד 17.12.2026\nסדנת DeepContact בתנועה ובקונטקט אימפרוביזציה לתרגול הקשבה עצמית, הבעת רצון וגבול, ושמירה על חיבור במפגש.\nhttps://mim21.github.io/merhav-bari/#event-ביי-לריצוי-סדנת-DeepContact-20261229-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%91%D7%99%D7%99-%D7%9C%D7%A8%D7%99%D7%A6%D7%95%D7%99-%D7%A1%D7%93%D7%A0%D7%AA-DeepContact-20261229-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "3ab6403fd1d5af41be8d1aafd4686753@merhav-bari",
+      "title": "גיא צור ולילית צור — נשימה לשנה החדשה – נשימה מעגלית ומדיטציית קונדליני",
+      "start": "2026-12-30T18:30:00+02:00",
+      "end": "2026-12-30T21:30:00+02:00",
+      "all_day": false,
+      "location": null,
+      "description": "בהנחיית גיא צור ולילית צור\nסדנת נשימה מעגלית ומדיטציית קונדליני בקבוצה קטנה לחיבור פנימי, רוגע ובהירות.\nhttps://mim21.github.io/intimi-beluz-events/#event-נשימה-לשנה-החדשה-נשימה-מעגלית-ומדיטציית-קונדליני-20261230-1830",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%A9%D7%99%D7%9E%D7%94-%D7%9C%D7%A9%D7%A0%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-%D7%A0%D7%A9%D7%99%D7%9E%D7%94-%D7%9E%D7%A2%D7%92%D7%9C%D7%99%D7%AA-%D7%95%D7%9E%D7%93%D7%99%D7%98%D7%A6%D7%99%D7%99%D7%AA-%D7%A7%D7%95%D7%A0%D7%93%D7%9C%D7%99%D7%A0%D7%99-20261230-1830",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "c4c57fcd3cce47a75fcb7c366611585b@merhav-bari",
+      "title": "נעם אנקר ורותם רם — NAIMA — מסע נשי במים החמים",
+      "start": "2026-12-30T19:00:00+02:00",
+      "end": "2026-12-30T22:00:00+02:00",
+      "all_day": false,
+      "location": "בריכה פרטית מחוממת ליד בנימינה",
+      "description": "בהנחיית נעם אנקר ורותם רם\nמחיר: 250₪ לחמש הנרשמות הראשונות | 320₪ מחיר מלא\nערב נשי במים חמים המשלב תנועה, מגע, נשימה, ציפה, ערסול ושיתוף לקראת השנה החדשה.\nhttps://mim21.github.io/merhav-bari/#event-NAIMA-מסע-נשי-במים-החמים-20261230-1900",
+      "url": "https://mim21.github.io/merhav-bari/#event-NAIMA-%D7%9E%D7%A1%D7%A2-%D7%A0%D7%A9%D7%99-%D7%91%D7%9E%D7%99%D7%9D-%D7%94%D7%97%D7%9E%D7%99%D7%9D-20261230-1900",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "2131aa3279b19c8e578a25c618333e43@merhav-bari",
+      "title": "שרית ואליאב מייסון, עמרי מירן וצוות מנחים — ריטריט זוגות בכרמים – יומיים של חיבור ואהבה",
+      "start": "2026-12-31T14:00:00+02:00",
+      "end": "2027-01-01T12:30:00+02:00",
+      "all_day": false,
+      "location": "קיבוץ כרמים, צפון הנגב",
+      "description": "בהנחיית שרית ואליאב מייסון, עמרי מירן וצוות מנחים\nריטריט זוגי בן יומיים בטבע המשלב שיאצו, תקשורת מקרבת, צילום, יוגה וזמן משותף להעמקת החיבור.\nhttps://mim21.github.io/intimi-beluz-events/#event-ריטריט-זוגות-בכרמים-יומיים-של-חיבור-ואהבה-20261231-1400",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%96%D7%95%D7%92%D7%95%D7%AA-%D7%91%D7%9B%D7%A8%D7%9E%D7%99%D7%9D-%D7%99%D7%95%D7%9E%D7%99%D7%99%D7%9D-%D7%A9%D7%9C-%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%90%D7%94%D7%91%D7%94-20261231-1400",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "e16b4f8e4e27ebcf2d59cda16684c209@merhav-bari",
+      "title": "ורד סבאג וערן שטרן — חוזרים לאהבה – ריטריט עומק לזוגות",
+      "start": "2026-12-31T14:00:00+02:00",
+      "end": "2026-12-31T16:00:00+02:00",
+      "all_day": false,
+      "location": "בית פרטי בפרדס חנה (המיקום המדויק יימסר לנרשמים)",
+      "description": "בהנחיית ורד סבאג וערן שטרן\nריטריט זוגי בן שלושה ימים להעמקת תקשורת, מגע, קרבה ואינטימיות בקבוצה קטנה.\nhttps://mim21.github.io/intimi-beluz-events/#event-חוזרים-לאהבה-ריטריט-עומק-לזוגות-20261231-1400",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%97%D7%95%D7%96%D7%A8%D7%99%D7%9D-%D7%9C%D7%90%D7%94%D7%91%D7%94-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A2%D7%95%D7%9E%D7%A7-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20261231-1400",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "862ff886402e42f43c5e92b51466e3a3@merhav-bari",
+      "title": "Wild Ginger — מאצ׳ ניו נוביייר גוד — ערב השנה החדשה",
+      "start": "2026-12-31T21:30:00+02:00",
+      "end": "2027-01-01T02:00:00+02:00",
+      "all_day": false,
+      "location": "פנטהאוז בחולון",
+      "description": "בהנחיית Wild Ginger\nמחיר: 50₪ לזוג — מוקדם עד 17.12.2026 | 70₪ לזוג — סבב 2 עד 24.12.2026 | 90₪ לזוג — מחיר מלא מ-24.12.2026 | אפשר להביא אלכוהול ואוכל; לחלופין 70₪ לבר ו-30₪ למלאי אוכל. ניתן לברר הנחה לצוות ההלפריות.\nמפגש חברתי לציון השנה החדשה באווירה פתוחה, עם מוזיקה, כיבוד וספירה משותפת לאחור.\nhttps://mim21.github.io/merhav-bari/#event-מאצ-ניו-נוביייר-גוד-ערב-השנה-החדשה-20261231-2130",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%90%D7%A6-%D7%A0%D7%99%D7%95-%D7%A0%D7%95%D7%91%D7%99%D7%99%D7%99%D7%A8-%D7%92%D7%95%D7%93-%D7%A2%D7%A8%D7%91-%D7%94%D7%A9%D7%A0%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-20261231-2130",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "cuddle",
+          "social"
+        ],
+        "touch": "central",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "391617f8c6847666a8935022b3d84f13@merhav-bari",
+      "title": "שיה ואדרי — WILD WOMEN TEMPLE #2 — מרחב נשי לחיבור ועונג",
+      "start": "2027-01-01T18:00:00+02:00",
+      "end": "2027-01-01T23:00:00+02:00",
+      "all_day": false,
+      "location": "עין הים · חדרה",
+      "description": "בהנחיית שיה ואדרי\nמרחב נשי לחקירת חיבור, ארוס, שובבות ועונג באמצעות נשימה, תנועה, מגע ונוכחות, בהנחיית שיה ואדרי.\nhttps://mim21.github.io/merhav-bari/#event-WILD-WOMEN-TEMPLE-2-מרחב-נשי-לחיבור-ועונג-20270101-1800",
+      "url": "https://mim21.github.io/merhav-bari/#event-WILD-WOMEN-TEMPLE-2-%D7%9E%D7%A8%D7%97%D7%91-%D7%A0%D7%A9%D7%99-%D7%9C%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%A2%D7%95%D7%A0%D7%92-20270101-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "fb175ed4ac0b0c092fdad5ec3d776a0c@merhav-bari",
+      "title": "Liora Jerushalmi וצוות — שבת מכורבלת — כרבולים ושירה מכורבלת",
+      "start": "2027-01-02T13:00:00+02:00",
+      "end": "2027-01-02T17:00:00+02:00",
+      "all_day": false,
+      "location": "בשבט, פאול קור 16 · תל אביב",
+      "description": "בהנחיית Liora Jerushalmi וצוות\nמרחב חופשי לכרבולים, חיבוקים והכרויות, שירה מכורבלת ואווירה טבעונית שיתופית. ההרשמה מראש ובאיזון מגדרי; גברים ללא איזון נכנסים לרשימת המתנה.\nhttps://mim21.github.io/merhav-bari/#event-שבת-מכורבלת-כרבולים-ושירה-מכורבלת-20270102-1300",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%A9%D7%91%D7%AA-%D7%9E%D7%9B%D7%95%D7%A8%D7%91%D7%9C%D7%AA-%D7%9B%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%95%D7%A9%D7%99%D7%A8%D7%94-%D7%9E%D7%9B%D7%95%D7%A8%D7%91%D7%9C%D7%AA-20270102-1300",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "cuddle"
+        ],
+        "touch": "central",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "332d568dbce2350a67f908923fa6d231@merhav-bari",
+      "title": "ליפז נוי — The THREESOME Experience — גילאי 25–40",
+      "start": "2027-01-02T13:30:00+02:00",
+      "end": "2027-01-02T22:00:00+02:00",
+      "all_day": false,
+      "location": "סטודיו נגיש עם מקלט צמוד; כתובת מדויקת תישלח לאחר האישור · תל אביב",
+      "description": "בהנחיית ליפז נוי\nמחיר: הרשמה מוקדמת עד 29.11.2026: 1,399₪ לזוג, 400₪ ליוניקורן | הרשמה רגילה עד 19.12.2026: 1,520₪ לזוג, 450₪ ליוניקורן | הרשמה אחרונה 20.12.2026–2.1.2027, אם יישארו מקומות: 1,670₪ לזוג, 500₪ ליוניקורן | מחיר לפי מדרגה בתוקף ביום התשלום; תשלום רק לאחר אישור התאמה; עד 3 תשלומים\nסדנת יום מונחית לנשים ולזוגות ליצירת חוויית שלישייה בטוחה ובהסכמה, עם שיח ותרגול על גבולות, פנטזיות, תשוקות ומשחקיות. עירום\nhttps://mim21.github.io/merhav-bari/#event-The-THREESOME-Experience-גילאי-25-40-20",
+      "url": "https://mim21.github.io/merhav-bari/#event-The-THREESOME-Experience-%D7%92%D7%99%D7%9C%D7%90%D7%99-25-40-20270102-1330",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "possible",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "0a2449e5b4db05f2e28961f3396cf736@merhav-bari",
+      "title": "אלון גושן ודודי מיכאל וייסבורט — טקס משיחה טנטרי — אלון גושן ודודי וייסבורט",
+      "start": "2027-01-02T17:00:00+02:00",
+      "end": "2027-01-02T21:00:00+02:00",
+      "all_day": false,
+      "location": "מיקום מדויק יישלח לנרשמים · פרדס חנה",
+      "description": "בהנחיית אלון גושן ודודי מיכאל וייסבורט\nמחיר: 500₪ ליחיד | 900₪ לזוג | ההרשמה מותנית בשיחת התאמה מקדימה\nטקס משיחה אינטימי וחושי הכולל שמן חם, כיסויי עיניים ומגע קבוצתי במרחב מונחה. מיועד לבעלי ניסיון במרחבי מיניות ומגע; כולל עירום מלא וההשתתפות מותנית בשיחת התאמה.\nhttps://mim21.github.io/merhav-bari/#event-טקס-משיחה-טנטרי-אלון-גושן-ודודי-וייסבורט-20270102-1700",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%98%D7%A7%D7%A1-%D7%9E%D7%A9%D7%99%D7%97%D7%94-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%90%D7%9C%D7%95%D7%9F-%D7%92%D7%95%D7%A9%D7%9F-%D7%95%D7%93%D7%95%D7%93%D7%99-%D7%95%D7%99%D7%99%D7%A1%D7%91%D7%95%D7%A8%D7%98-20270102-1700",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "expected",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "1be6c60e19b386005d5a00bb514c0852@merhav-bari",
+      "title": "רותם רם — אהבה במים — סדנה זוגית של מגע אוהב",
+      "start": "2027-01-02T18:00:00+02:00",
+      "end": "2027-01-02T20:30:00+02:00",
+      "all_day": false,
+      "location": "בריכה פרטית ליד בנימינה; כתובת מדויקת תישלח לנרשמים",
+      "description": "בהנחיית רותם רם\nמחיר: 750₪ לזוג | ניתן לשלם בשני תשלומים\nסדנה זוגית מונחית של מגע אוהב במים חמים, המשלבת רגש, משחקיות, אירוטיקה, רוך ואינטימיות. כל זוג מתרגל יחד; עירום אופציונלי.\nhttps://mim21.github.io/merhav-bari/#event-אהבה-במים-סדנה-זוגית-של-מגע-אוהב-20270102-1800",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%90%D7%94%D7%91%D7%94-%D7%91%D7%9E%D7%99%D7%9D-%D7%A1%D7%93%D7%A0%D7%94-%D7%96%D7%95%D7%92%D7%99%D7%AA-%D7%A9%D7%9C-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-20270102-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "erotic",
+        "nudity": "possible",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "ea214b237d21cf8cea644d4fa9a76cb6@merhav-bari",
+      "title": "אדם לביא — בריאת מציאות דרך הגוף – ריטריט ערב לשנה החדשה",
+      "start": "2027-01-02T18:00:00+02:00",
+      "end": "2027-01-02T23:00:00+02:00",
+      "all_day": false,
+      "location": "יוגה הום · בני ציון",
+      "description": "בהנחיית אדם לביא\nריטריט ערב חווייתי המשלב נשימה, תנועה, ריקוד וחיבורי לב ליצירת כוונה לשנה החדשה.\nhttps://mim21.github.io/intimi-beluz-events/#event-בריאת-מציאות-דרך-הגוף-ריטריט-ערב-לשנה-החדשה-20270102-1800",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%91%D7%A8%D7%99%D7%90%D7%AA-%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-%D7%93%D7%A8%D7%9A-%D7%94%D7%92%D7%95%D7%A3-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%A2%D7%A8%D7%91-%D7%9C%D7%A9%D7%A0%D7%94-%D7%94%D7%97%D7%93%D7%A9%D7%94-20270102-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "dance",
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "e946b89174f7d905cc8f2421cc2cd6c0@merhav-bari",
+      "title": "אבישג מאיה זלוף — פולי מתכרבלים — פרדס חנה",
+      "start": "2027-01-04T20:00:00+02:00",
+      "end": "2027-01-05T00:00:00+02:00",
+      "all_day": false,
+      "location": "פרדס חנה",
+      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מפגש פולי מתכרבלים. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-פולי-מתכרבלים-פרדס-חנה-20270104-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%A4%D7%95%D7%9C%D7%99-%D7%9E%D7%AA%D7%9B%D7%A8%D7%91%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20270104-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "social"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "09993641d533b0d675c3f28cc444945c@merhav-bari",
+      "title": "יניב גולד (אוקאס) — ARTS OF LOVE — מחזור ינואר",
+      "start": "2027-01-05T18:00:00+02:00",
+      "end": "2027-01-05T21:30:00+02:00",
+      "all_day": false,
+      "location": "בית להיוולד מחדש, מרדכי אנילביץ׳ 62 · תל אביב",
+      "description": "בהנחיית יניב גולד (אוקאס)\nמחיר: 1,850₪ מחיר נוכחי | 2,100₪ מחיר רגיל | 10 מפגשים; מחיר נוכחי 1,850₪ ומחיר רגיל 2,100₪; ניתן לשלם בתשלומים; הרשמה לאחר שיחת התאמה\nקורס מעשי בן עשרה מפגשים באומנויות האהבה, היחסים והמיניות בדרך הטנטרה, ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/merhav-bari/#event-ARTS-OF-LOVE-מחזור-ינואר-20270105-1800",
+      "url": "https://mim21.github.io/merhav-bari/#event-ARTS-OF-LOVE-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-20270105-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "c7d00ed3e9f79fd7333fe078e76888af@merhav-bari",
+      "title": "יצחק — הכרבולייה — מסיבת כרבולים בהרי ירושלים",
+      "start": "2027-01-06T20:00:00+02:00",
+      "end": "2027-01-07T00:00:00+02:00",
+      "all_day": false,
+      "location": "סטודיו באזור הדסה עין כרם; כתובת מדויקת תישלח לנרשמים · ירושלים",
+      "description": "בהנחיית יצחק\nמחיר: 50₪ דמי שמירת מקום | המשך התשלום בדאנה | דמי שמירת המקום מכסים הוצאות ואינם מוחזרים במקרה של איחור או ביטול.\nערב כרבולים ומגע לא-מיני הכולל מעגל פתיחה, הסכמות וגבולות, תרגילים מונחים וזמן חופשי למגע לבחירה. ההשתתפות באיזון מגדרי וללא עירום, אלכוהול או משני תודעה; אין כניסה לאחר תחילת הערב.\nhttps://mim21.github.io/merhav-bari/#event-הכרבולייה-מסיבת-כרבולים-בהרי-ירושלים-20270106-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9B%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%99%D7%94-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%91%D7%94%D7%A8%D7%99-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-20270106-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "cuddle"
+        ],
+        "touch": "optional",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "95e9159b499887e9cfad8365067c538f@merhav-bari",
+      "title": "סער וסשה — ריטריט DeepContact — חמשוש ביער המאכל",
+      "start": "2027-01-07T16:00:00+02:00",
+      "end": "2027-01-08T16:00:00+02:00",
+      "all_day": false,
+      "location": "יער המאכל · בית לחם הגלילית",
+      "description": "בהנחיית סער וסשה\nמחיר: 790₪ בהרשמה מוקדמת עד 23.12.2026 | 1,190₪ מחיר רגיל | הרשמה מוקדמת עד 23.12.2026\nריטריט DeepContact בן שלושה ימים עם שיעורים, ג׳אמים ומפגשי גוף ולב. הלינה בסטודיו או בקמפינג, והמשתתפים מביאים מצרכים או אוכל מוכן ומבשלים יחד במטבח המאובזר.\nhttps://mim21.github.io/merhav-bari/#event-ריטריט-DeepContact-חמשוש-ביער-המאכל-20270107-1600",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-DeepContact-%D7%97%D7%9E%D7%A9%D7%95%D7%A9-%D7%91%D7%99%D7%A2%D7%A8-%D7%94%D7%9E%D7%90%D7%9B%D7%9C-20270107-1600",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "ad45db3ca13ab17a72cd048ece8d2fc2@merhav-bari",
+      "title": "גילי ברקן — Restart — מסע חקירה טנטרי לזוגות",
+      "start": "2027-01-08T10:00:00+02:00",
+      "end": "2027-01-08T12:00:00+02:00",
+      "all_day": false,
+      "location": "עדנים",
+      "description": "בהנחיית גילי ברקן\nמחיר: 850₪ לזוג לארבעת הזוגות הראשונים | 980₪ לזוג מחיר רגיל | המחיר המוקדם מיועד לארבעת הזוגות הראשונים\nסדנה יומית לזוגות להיכרות עם יסודות הטנטרה דרך תרגולים רכים, תקשורת, נוכחות, אינטימיות רגשית ומגע אוהב. ללא עירום וללא מגע נועז; כל זוג מתרגל יחד.\nhttps://mim21.github.io/merhav-bari/#event-Restart-מסע-חקירה-טנטרי-לזוגות-20270108-1000",
+      "url": "https://mim21.github.io/merhav-bari/#event-Restart-%D7%9E%D7%A1%D7%A2-%D7%97%D7%A7%D7%99%D7%A8%D7%94-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20270108-1000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים",
+        "Intimi Bluz"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra",
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "11018facc766da42633b646bf1b502d8@merhav-bari",
+      "title": "חגית (מוהאנה) משאלי וגילי (סננד) אור ברקן — Winter Nights — מקדש טנטרי מונחה",
+      "start": "2027-01-09T18:30:00+02:00",
+      "end": "2027-01-09T23:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית חגית (מוהאנה) משאלי וגילי (סננד) אור ברקן\nמחיר: 290₪ ליחיד/ה עד 30.12.2026 | 550₪ לזוג עד 30.12.2026 | 340₪ ליחיד/ה מ-31.12.2026 | 620₪ לזוג מ-31.12.2026 | מחיר ליחיד/ה או לזוג; הרשמה ותשלום לאחר אישור המנחות\nמקדש טנטרי מונחה באיזון מגדרי לגילאי 25–40, עם תרגול נוכחות, מגע, עונג, הקשבה, גבולות והסכמה. עירום חלקי אפשרי מתוך בחירה.\nhttps://mim21.github.io/merhav-bari/#event-Winter-Nights-מקדש-טנטרי-מונחה-20270109-1830",
+      "url": "https://mim21.github.io/merhav-bari/#event-Winter-Nights-%D7%9E%D7%A7%D7%93%D7%A9-%D7%98%D7%A0%D7%98%D7%A8%D7%99-%D7%9E%D7%95%D7%A0%D7%97%D7%94-20270109-1830",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "possible",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "8b052197912b6635912b42c3aad9a7bb@merhav-bari",
+      "title": "גילי ברקן וחגית (מוהאנה) משאלי — ANIMA · Emotion & Body Lab — יסודות הטנטרה",
+      "start": "2027-01-12T18:00:00+02:00",
+      "end": "2027-01-12T22:00:00+02:00",
+      "all_day": false,
+      "location": "פרדס חנה",
+      "description": "בהנחיית גילי ברקן וחגית (מוהאנה) משאלי\nמחיר: 1,500₪ לעשרת הנרשמים הראשונים | 1,700₪ לעשרת הנרשמים הבאים | 1,950₪ מחיר רגיל | מחיר למשתתף לכל עשרת המפגשים\nסדנה תהליכית בת עשרה מפגשים לנשים ולגברים, החוקרת רגשות, אותנטיות, גבולות ומערכות יחסים דרך כלים מעולם הטנטרה וחוויית הגוף. המרחב ללא עירום.\nhttps://mim21.github.io/merhav-bari/#event-ANIMA-Emotion-Body-Lab-יסודות-הטנטרה-20270112-1800",
+      "url": "https://mim21.github.io/merhav-bari/#event-ANIMA-Emotion-Body-Lab-%D7%99%D7%A1%D7%95%D7%93%D7%95%D7%AA-%D7%94%D7%98%D7%A0%D7%98%D7%A8%D7%94-20270112-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra",
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "722490166bd8fb1703f8ff71be735e57@merhav-bari",
+      "title": "תמר אילן — נוכחות והקשבה דרך מודל התשוקה",
+      "start": "2027-01-12T20:30:00+02:00",
+      "end": "2027-01-12T22:30:00+02:00",
+      "all_day": false,
+      "location": "זום – קהילת נשות אש ואדמה נשית · אונליין",
+      "description": "בהנחיית תמר אילן\nהרצאת זום לנשים על נוכחות והקשבה דרך מודל התשוקה במסגרת קהילת אש ואדמה נשית.\nhttps://mim21.github.io/intimi-beluz-events/#event-נוכחות-והקשבה-דרך-מודל-התשוקה-20270112-2030",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%95%D7%9B%D7%97%D7%95%D7%AA-%D7%95%D7%94%D7%A7%D7%A9%D7%91%D7%94-%D7%93%D7%A8%D7%9A-%D7%9E%D7%95%D7%93%D7%9C-%D7%94%D7%AA%D7%A9%D7%95%D7%A7%D7%94-20270112-2030",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "98ac5501c74d48bba7d5ce7af8d3388f@merhav-bari",
+      "title": "אבישג מאיה זלוף — מסיבת כירבולים — תל אביב",
+      "start": "2027-01-14T20:00:00+02:00",
+      "end": "2027-01-15T00:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-תל-אביב-20270114-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-20270114-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "social"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "40a959b9136fe2e7a16de6f650851a91@merhav-bari",
+      "title": "Kinky Cats Party — מסיבת קונספט למבוגרים",
+      "start": "2027-01-21T19:00:00+02:00",
+      "end": "2027-01-22T03:00:00+02:00",
+      "all_day": false,
+      "location": "בית פרטי בלב השרון",
+      "description": "בהנחיית Kinky Cats Party\nמחיר: 200₪ ליחידה | 300₪ ליחיד | 400₪ לזוג | הרשמה מראש בלבד; הרשמת יחידים כפופה לאיזון המשתתפים\nמסיבת קונספט אינטימית למבוגרים באווירה משחקית, עם מוזיקה, ריקודים, מופעים ומרחבי היכרות. ההשתתפות מבוססת על בחירה, הסכמה וכיבוד גבולות.\nhttps://mim21.github.io/merhav-bari/#event-Kinky-Cats-Party-מסיבת-קונספט-למבוגרים-20270121-1900",
+      "url": "https://mim21.github.io/merhav-bari/#event-Kinky-Cats-Party-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%A7%D7%95%D7%A0%D7%A1%D7%A4%D7%98-%D7%9C%D7%9E%D7%91%D7%95%D7%92%D7%A8%D7%99%D7%9D-20270121-1900",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "culture",
+          "dance",
+          "party"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "5ed1b44d3c1f18530100ed2241e1006b@merhav-bari",
+      "title": "דפנה גור — לשחרר את הפצע המיני שלי",
+      "start": "2027-01-26T20:30:00+02:00",
+      "end": "2027-01-26T22:30:00+02:00",
+      "all_day": false,
+      "location": "זום – קהילת נשות אש ואדמה נשית · אונליין",
+      "description": "בהנחיית דפנה גור\nהרצאת זום לנשים על ריפוי ושחרור הפצע המיני במסגרת קהילת אש ואדמה נשית.\nhttps://mim21.github.io/intimi-beluz-events/#event-לשחרר-את-הפצע-המיני-שלי-20270126-2030",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%A9%D7%97%D7%A8%D7%A8-%D7%90%D7%AA-%D7%94%D7%A4%D7%A6%D7%A2-%D7%94%D7%9E%D7%99%D7%A0%D7%99-%D7%A9%D7%9C%D7%99-20270126-2030",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "a8a150460e4c53636e0ad4b34b2b90ed@merhav-bari",
+      "title": "רותם רם ולירז סיאני לופז — התגלות – מסע נשי עירום במדבר",
+      "start": "2027-01-27T14:00:00+02:00",
+      "end": "2027-01-28T14:00:00+02:00",
+      "all_day": false,
+      "location": "חאן שקדי, נאות הכיכר (דרום ים המלח)",
+      "description": "בהנחיית רותם רם ולירז סיאני לופז\nמסע נשי בן 24 שעות במדבר המשלב תנועה, כתיבה, התבודדות, צילום ותהליכי חיבור לגוף ולטבע.\nhttps://mim21.github.io/intimi-beluz-events/#event-התגלות-מסע-נשי-עירום-במדבר-20270127-1400",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%AA%D7%92%D7%9C%D7%95%D7%AA-%D7%9E%D7%A1%D7%A2-%D7%A0%D7%A9%D7%99-%D7%A2%D7%99%D7%A8%D7%95%D7%9D-%D7%91%D7%9E%D7%93%D7%91%D7%A8-20270127-1400",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "possible",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "27877c7266aa0d4502cd29f8f2f4be0a@merhav-bari",
+      "title": "אבישג מאיה זלוף — מסיבת כירבולים — לנשים בלבד — תל אביב",
+      "start": "2027-01-28T20:00:00+02:00",
+      "end": "2027-01-29T00:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-תל-אביב-20270128-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%9C%D7%91%D7%93-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-20270128-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "social"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "cfd4dfcfd65219d93686d491b28485ab@gmail-events",
+      "title": "יניב גולד אוקאס וצוות מנחות ומנחים — Arts of Love — קורס אומנויות האהבה, מחזור 5 · סיום הקורס",
+      "start": "2027-02-01T18:00:00+02:00",
+      "end": "2027-02-01T21:30:00+02:00",
+      "all_day": false,
+      "location": "בית להיוולד מחדש, מרדכי אנילביץ 62 · תל אביב-יפו",
+      "description": "בהנחיית יניב גולד אוקאס וצוות מנחות ומנחים\nקורס בן עשרה מפגשים באומנויות האהבה, יחסים ומיניות בדרך הטנטרה, ללא עירום וללא מגע נועז.\nקורס של 10 מפגשים בימי שני. ימי שני, 30.11.26–1.2.27, 10 מפגשים, 18:00–21:30. כאן מוצגים רק המפגש הראשון והאחרון כדי לא להסתיר אירועים אחרים.\nhttps://mim21.github.io/gmail-events/#event-Arts-of-Love-קורס-אומנויות-האהבה-מחזור-5-20261130-1800",
+      "url": "https://mim21.github.io/gmail-events/#event-Arts-of-Love-%D7%A7%D7%95%D7%A8%D7%A1-%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%90%D7%94%D7%91%D7%94-%D7%9E%D7%97%D7%96%D7%95%D7%A8-5-20261130-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Gmail Events",
+        "Intimi Bluz"
+      ],
+      "calendar": "Gmail Events",
+      "calendar_id": "gmail-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "9261657fa06d60e163d9808ba7769dba@merhav-bari",
+      "title": "אבישג מאיה זלוף — מסיבת כירבולים — פרדס חנה",
+      "start": "2027-02-11T20:00:00+02:00",
+      "end": "2027-02-12T00:00:00+02:00",
+      "all_day": false,
+      "location": "פרדס חנה",
+      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-פרדס-חנה-20270211-2000",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20270211-2000",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "social"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "b18e52db54a0c140b998fcac9de37947@merhav-bari",
+      "title": "אסנת לביא — יסוד האש מול יסוד האדמה שבגוף ובמחזוריות הנשית",
+      "start": "2027-02-16T20:30:00+02:00",
+      "end": "2027-02-16T22:30:00+02:00",
+      "all_day": false,
+      "location": "זום – קהילת נשות אש ואדמה נשית · אונליין",
+      "description": "בהנחיית אסנת לביא\nהרצאת זום לנשים על יסודות האש והאדמה בגוף ובמחזוריות הנשית.\nhttps://mim21.github.io/intimi-beluz-events/#event-יסוד-האש-מול-יסוד-האדמה-שבגוף-ובמחזוריות-הנשית-20270216-2030",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%A1%D7%95%D7%93-%D7%94%D7%90%D7%A9-%D7%9E%D7%95%D7%9C-%D7%99%D7%A1%D7%95%D7%93-%D7%94%D7%90%D7%93%D7%9E%D7%94-%D7%A9%D7%91%D7%92%D7%95%D7%A3-%D7%95%D7%91%D7%9E%D7%97%D7%96%D7%95%D7%A8%D7%99%D7%95%D7%AA-%D7%94%D7%A0%D7%A9%D7%99%D7%AA-20270216-2030",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "0da9141ebc306793f59630dc3e162ac3@merhav-bari",
+      "title": "גילי ברקן — Restart — ריטריט טנטרה לזוגות",
+      "start": "2027-03-05T12:00:00+02:00",
+      "end": "2027-03-05T17:00:00+02:00",
+      "all_day": false,
+      "location": "מלון בית אורן, הכרמל",
+      "description": "בהנחיית גילי ברקן\nמחיר: 2,750₪ לזוג בהרשמה מוקדמת | 3,500₪ לזוג בהרשמה מאוחרת | נותרו שני מקומות במחיר ההרשמה המוקדמת\nריטריט סוף שבוע לזוגות עם תרגולי טנטרה רכים לחיבור פנימי וזוגי, קרבה ואינטימיות. כולל לינה, שלוש ארוחות ואולם סדנאות פרטי; ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/merhav-bari/#event-Restart-ריטריט-טנטרה-לזוגות-20270305-1200",
+      "url": "https://mim21.github.io/merhav-bari/#event-Restart-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98-%D7%98%D7%A0%D7%98%D7%A8%D7%94-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20270305-1200",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "retreat",
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "944bf96de9226ae2e89b09050c924661e115abb50ca249f68f09034115f118e3@body-events",
+      "title": "יניב גולד (אוקאס), שרון רלוי וצוות מנחים — אומנויות האהבה, היחסים והמיניות – מחזור ינואר",
+      "start": "2027-03-09T00:00:00+02:00",
+      "end": "2027-03-10T00:00:00+02:00",
+      "all_day": true,
+      "location": "בית להיוולד מחדש, מרדכי אנילביץ 62 · תל אביב",
+      "description": "בהנחיית יניב גולד (אוקאס), שרון רלוי וצוות מנחים\nקורס בן עשרה מפגשים בימי שלישי על מיניות, יחסים וטנטרה, ללא עירום וללא מגע נועז.\nhttps://mim21.github.io/intimi-beluz-events/#event-אומנויות-האהבה-היחסים-והמיניות-מחזור-ינואר-20270105-1800\nתאריך התחלה: 05/01/2027 · תאריך סיום: 09/03/2027",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%90%D7%95%D7%9E%D7%A0%D7%95%D7%99%D7%95%D7%AA-%D7%94%D7%90%D7%94%D7%91%D7%94-%D7%94%D7%99%D7%97%D7%A1%D7%99%D7%9D-%D7%95%D7%94%D7%9E%D7%99%D7%A0%D7%99%D7%95%D7%AA-%D7%9E%D7%97%D7%96%D7%95%D7%A8-%D7%99%D7%A0%D7%95%D7%90%D7%A8-20270105-1800",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "none",
+        "relationship": "unknown"
+      }
+    }
+  ]
+}
