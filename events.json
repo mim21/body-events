@@ -1,7 +1,7 @@
 {
   "schema": "calcore.body-events-public/v1",
-  "generated_at": "2026-12-25T20:15:06.967736+00:00",
-  "count": 44,
+  "generated_at": "2026-12-27T06:31:49.283774+00:00",
+  "count": 43,
   "taxonomy_schema": [
     {
       "key": "modality",
@@ -159,34 +159,6 @@
   ],
   "events": [
     {
-      "id": "f57c2560307fe045d7626a299cd84640@merhav-bari",
-      "title": "מילה מיתר — תודעת עונג — ערב טנטרה זוגי",
-      "start": "2026-12-24T20:00:00+02:00",
-      "end": "2026-12-25T00:00:00+02:00",
-      "all_day": false,
-      "location": "תל אביב; כתובת מדויקת תימסר לנרשמים",
-      "description": "בהנחיית מילה מיתר\nארבע שעות לזוגות של משחקי מגע חושניים ותרגולי טנטרה לחיבור, אינטימיות ותקשורת. התרגול הוא בין בני הזוג בלבד וללא עירום.\nhttps://mim21.github.io/merhav-bari/#event-תודעת-עונג-ערב-טנטרה-זוגי-20261224-2000",
-      "url": "https://mim21.github.io/merhav-bari/#event-%D7%AA%D7%95%D7%93%D7%A2%D7%AA-%D7%A2%D7%95%D7%A0%D7%92-%D7%A2%D7%A8%D7%91-%D7%98%D7%A0%D7%98%D7%A8%D7%94-%D7%96%D7%95%D7%92%D7%99-20261224-2000",
-      "image": null,
-      "source": null,
-      "source_url": null,
-      "discovered_via": [
-        "מרחב בריא – אירועים"
-      ],
-      "calendar": "מרחב בריא – אירועים",
-      "calendar_id": "merhav-bari",
-      "eligibility": "in_scope",
-      "taxonomy": {
-        "modalities": [
-          "tantra"
-        ],
-        "touch": "unknown",
-        "sexuality": "sensual",
-        "nudity": "none",
-        "relationship": "unknown"
-      }
-    },
-    {
       "id": "9901e0a97bdcd0ba913d1d55779bb22d@merhav-bari",
       "title": "קרן אייל מלמד — יותר מדי – ריטריט עירוני של כתיבה דרך הגוף",
       "start": "2026-12-25T09:00:00+02:00",
@@ -203,60 +175,6 @@
       ],
       "calendar": "Intimi Bluz",
       "calendar_id": "intimi-beluz-events",
-      "eligibility": "in_scope",
-      "taxonomy": {
-        "modalities": [
-          "retreat"
-        ],
-        "touch": "unknown",
-        "sexuality": "unknown",
-        "nudity": "unknown",
-        "relationship": "unknown"
-      }
-    },
-    {
-      "id": "f95333d15081ac26665d0098924a4531@merhav-bari",
-      "title": "תמיר ארז ונירית שפירא — פשוט לאהוב – מקדש אינטימיות, חיבור ואהבה בטבע",
-      "start": "2026-12-25T11:00:00+02:00",
-      "end": "2026-12-25T16:30:00+02:00",
-      "all_day": false,
-      "location": "בורות לוץ, נחל אלות והר רמון · מצפה רמון",
-      "description": "בהנחיית תמיר ארז ונירית שפירא\nמסע מדברי בן יומיים המשלב אינטימיות, חיבור, תנועה ועבודה קבוצתית בטבע.\nhttps://mim21.github.io/intimi-beluz-events/#event-פשוט-לאהוב-מקדש-אינטימיות-חיבור-ואהבה-בטבע-20261225-1100",
-      "url": "https://mim21.github.io/intimi-beluz-events/#event-%D7%A4%D7%A9%D7%95%D7%98-%D7%9C%D7%90%D7%94%D7%95%D7%91-%D7%9E%D7%A7%D7%93%D7%A9-%D7%90%D7%99%D7%A0%D7%98%D7%99%D7%9E%D7%99%D7%95%D7%AA-%D7%97%D7%99%D7%91%D7%95%D7%A8-%D7%95%D7%90%D7%94%D7%91%D7%94-%D7%91%D7%98%D7%91%D7%A2-20261225-1100",
-      "image": null,
-      "source": null,
-      "source_url": null,
-      "discovered_via": [
-        "Intimi Bluz"
-      ],
-      "calendar": "Intimi Bluz",
-      "calendar_id": "intimi-beluz-events",
-      "eligibility": "in_scope",
-      "taxonomy": {
-        "modalities": [],
-        "touch": "unknown",
-        "sexuality": "unknown",
-        "nudity": "unknown",
-        "relationship": "unknown"
-      }
-    },
-    {
-      "id": "39c54785e7c571bd9f09cd9d12e7149c@merhav-bari",
-      "title": "סער וסשה — ריטריטון DeepContact — שישבת ביער המאכל",
-      "start": "2026-12-25T15:00:00+02:00",
-      "end": "2026-12-25T16:00:00+02:00",
-      "all_day": false,
-      "location": "יער המאכל · בית לחם הגלילית",
-      "description": "בהנחיית סער וסשה\nמחיר: 580₪ בהרשמה מוקדמת עד 17.11.2026 | 690₪ מחיר רגיל | הרשמה מוקדמת עד 17.11.2026\nריטריט מקוצר בן 25 שעות של DeepContact עם סשנים של תנועה מחברת, שיעורי טכניקה, ג׳אמים וחניכה בין מנוסים לחדשים. הלינה בסטודיו או בקמפינג, והמשתתפים מביאים אוכל מוכן וציוד לינה.\nhttps://mim21.github.io/merhav-bari/#event-ריטריטון-DeepContact-שישבת-ביער-המאכל-20261225-1500",
-      "url": "https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%D7%95%D7%9F-DeepContact-%D7%A9%D7%99%D7%A9%D7%91%D7%AA-%D7%91%D7%99%D7%A2%D7%A8-%D7%94%D7%9E%D7%90%D7%9B%D7%9C-20261225-1500",
-      "image": null,
-      "source": null,
-      "source_url": null,
-      "discovered_via": [
-        "מרחב בריא – אירועים"
-      ],
-      "calendar": "מרחב בריא – אירועים",
-      "calendar_id": "merhav-bari",
       "eligibility": "in_scope",
       "taxonomy": {
         "modalities": [
@@ -446,7 +364,7 @@
       "end": "2026-12-29T00:00:00+02:00",
       "all_day": false,
       "location": "פרדס חנה",
-      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-פרדס-חנה-20261228-2000\nמחיר: כרטיס לאישה: 100 ₪ (נבדק 25.12.2026)\nמקור מחיר: https://secure.cardcom.solutions/EA/EA5/WtLXIiD4UEOJO8tLYs3TIQ/PaymentSP",
+      "description": "בהנחיית אבישג מאיה זלוף\nמחיר: 100₪ — כרטיס לאישה | הרכישה מיועדת לנשים בלבד\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-פרדס-חנה-20261228-2000",
       "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%9C%D7%91%D7%93-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20261228-2000",
       "image": null,
       "source": null,
@@ -691,6 +609,34 @@
       }
     },
     {
+      "id": "c07a9fdd91c780a8e7eb313a50b7dac6@merhav-bari",
+      "title": "אביב שיטרית — הליכת מלאכים — סדנת ריפוי עצמי דרך האהבה",
+      "start": "2026-12-31T19:00:00+02:00",
+      "end": "2026-12-31T23:00:00+02:00",
+      "all_day": false,
+      "location": "ליד תחנת רכבת השלום · תל אביב",
+      "description": "בהנחיית אביב שיטרית\nמחיר: 150₪ מחיר רגיל | 120₪ מחיר מוקדם עד 30.11.2026 | הדף הרשמי אינו מציין אם המחיר לאדם או לזוג; ההרשמה מראש בלבד ואין הרשמה במקום\nסדנת מגע קשוב ואוהב לזוגות וליחידים, בהנחיית אביב שיטרית.\nhttps://mim21.github.io/merhav-bari/#event-הליכת-מלאכים-סדנת-ריפוי-עצמי-דרך-האהבה-20261231-1900",
+      "url": "https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9C%D7%99%D7%9B%D7%AA-%D7%9E%D7%9C%D7%90%D7%9B%D7%99%D7%9D-%D7%A1%D7%93%D7%A0%D7%AA-%D7%A8%D7%99%D7%A4%D7%95%D7%99-%D7%A2%D7%A6%D7%9E%D7%99-%D7%93%D7%A8%D7%9A-%D7%94%D7%90%D7%94%D7%91%D7%94-20261231-1900",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "מרחב בריא – אירועים"
+      ],
+      "calendar": "מרחב בריא – אירועים",
+      "calendar_id": "merhav-bari",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "workshop"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
       "id": "862ff886402e42f43c5e92b51466e3a3@merhav-bari",
       "title": "Wild Ginger — מאצ׳ ניו נוביייר גוד — ערב השנה החדשה",
       "start": "2026-12-31T21:30:00+02:00",
@@ -897,7 +843,7 @@
       "end": "2027-01-05T00:00:00+02:00",
       "all_day": false,
       "location": "פרדס חנה",
-      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מפגש פולי מתכרבלים. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-פולי-מתכרבלים-פרדס-חנה-20270104-2000\nמחיר: כרטיס לאישה: 120 ₪; שני כרטיסים (גבר ואישה): 200 ₪ (נבדק 25.12.2026)\nמקור מחיר: https://secure.cardcom.solutions/EA/EA5/o2HnWhdcD0CRMUpXYhQUSQ/PaymentSP",
+      "description": "בהנחיית אבישג מאיה זלוף\nמחיר: 120₪ — כרטיס לאישה | 200₪ — שני כרטיסים, לגבר ולאישה | המחיר משתנה לפי סוג הכרטיס\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מפגש פולי מתכרבלים. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-פולי-מתכרבלים-פרדס-חנה-20270104-2000",
       "url": "https://mim21.github.io/merhav-bari/#event-%D7%A4%D7%95%D7%9C%D7%99-%D7%9E%D7%AA%D7%9B%D7%A8%D7%91%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20270104-2000",
       "image": null,
       "source": null,
@@ -1123,7 +1069,7 @@
       "end": "2027-01-15T00:00:00+02:00",
       "all_day": false,
       "location": "תל אביב",
-      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-תל-אביב-20270114-2000\nמחיר: כרטיס לאישה: 150 ₪; צמד כרטיסים: 300 ₪ (נבדק 25.12.2026)\nמקור מחיר: https://secure.cardcom.solutions/EA/EA5/l5SfEtope0y42Sd2z1TnAQ/PaymentSP",
+      "description": "בהנחיית אבישג מאיה זלוף\nמחיר: 150₪ — כרטיס לאישה | 300₪ — צמד כרטיסים | המחיר משתנה לפי סוג הכרטיס\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-תל-אביב-20270114-2000",
       "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-20270114-2000",
       "image": null,
       "source": null,
@@ -1167,6 +1113,35 @@
           "culture",
           "dance",
           "party"
+        ],
+        "touch": "unknown",
+        "sexuality": "unknown",
+        "nudity": "unknown",
+        "relationship": "unknown"
+      }
+    },
+    {
+      "id": "49dbd4a4bbc708ef47dbf96de9292f7a@merhav-bari",
+      "title": "חגית משאלי (מוהאנה) ואננדה — Sacred Play – סדנת טנטרה ו-BDSM לזוגות",
+      "start": "2027-01-23T17:30:00+02:00",
+      "end": "2027-01-23T22:00:00+02:00",
+      "all_day": false,
+      "location": "תל אביב",
+      "description": "בהנחיית חגית משאלי (מוהאנה) ואננדה\nסדנה זוגית לתרגול תקשורת, גבולות, שליטה והתמסרות בשילוב טנטרה ו-BDSM.\nhttps://mim21.github.io/intimi-beluz-events/#event-Sacred-Play-סדנת-טנטרה-ו-BDSM-לזוגות-20270123-1730",
+      "url": "https://mim21.github.io/intimi-beluz-events/#event-Sacred-Play-%D7%A1%D7%93%D7%A0%D7%AA-%D7%98%D7%A0%D7%98%D7%A8%D7%94-%D7%95-BDSM-%D7%9C%D7%96%D7%95%D7%92%D7%95%D7%AA-20270123-1730",
+      "image": null,
+      "source": null,
+      "source_url": null,
+      "discovered_via": [
+        "Intimi Bluz"
+      ],
+      "calendar": "Intimi Bluz",
+      "calendar_id": "intimi-beluz-events",
+      "eligibility": "in_scope",
+      "taxonomy": {
+        "modalities": [
+          "tantra",
+          "workshop"
         ],
         "touch": "unknown",
         "sexuality": "unknown",
@@ -1233,7 +1208,7 @@
       "end": "2027-01-29T00:00:00+02:00",
       "all_day": false,
       "location": "תל אביב",
-      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-תל-אביב-20270128-2000\nמחיר: כרטיס לאישה: 150 ₪ (נבדק 25.12.2026)\nמקור מחיר: https://secure.cardcom.solutions/EA/EA5/PGq9kjwv9kWtfskGFJDrMQ/PaymentSP",
+      "description": "בהנחיית אבישג מאיה זלוף\nמחיר: 150₪ — כרטיס לאישה | הרכישה מיועדת לנשים בלבד\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. לנשים בלבד. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-לנשים-בלבד-תל-אביב-20270128-2000",
       "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9C%D7%A0%D7%A9%D7%99%D7%9D-%D7%91%D7%9C%D7%91%D7%93-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-20270128-2000",
       "image": null,
       "source": null,
@@ -1290,7 +1265,7 @@
       "end": "2027-02-12T00:00:00+02:00",
       "all_day": false,
       "location": "פרדס חנה",
-      "description": "בהנחיית אבישג מאיה זלוף\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-פרדס-חנה-20270211-2000\nמחיר: כרטיס לאישה: 100 ₪; שני כרטיסים (גבר ואישה): 200 ₪ (נבדק 25.12.2026)\nמקור מחיר: https://secure.cardcom.solutions/EA/EA5/WtLXIiD4UEOJO8tLYs3TIQ/PaymentSP",
+      "description": "בהנחיית אבישג מאיה זלוף\nמחיר: 100₪ — כרטיס לאישה | 200₪ — שני כרטיסים, לגבר ולאישה | המחיר משתנה לפי סוג הכרטיס\nמפגש חברתי של מגע, הקשבה וגבולות. התכנסות 20:00, תחילת הפעילות 20:30, סיום בחצות. מקור: https://avishagmaya.com/kirbulim/\nhttps://mim21.github.io/merhav-bari/#event-מסיבת-כירבולים-פרדס-חנה-20270211-2000",
       "url": "https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%99%D7%A8%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%A4%D7%A8%D7%93%D7%A1-%D7%97%D7%A0%D7%94-20270211-2000",
       "image": null,
       "source": null,
