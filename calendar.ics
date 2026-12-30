@@ -6,27 +6,8 @@ X-WR-CALNAME:אירועי מגע
 X-WR-CALDESC:אירועי גוף\, מגע ואינטימיות · Body Even
  ts
 BEGIN:VEVENT
-UID:19422a5b4cf561e2ff33cb48e6e25a85@merhav-bari
-DTSTAMP:20210113T200258Z
-DTSTART:20261228T173000Z
-DTEND:20261228T213000Z
-SUMMARY:טלי זמיר — Play Lab – מעבדת חקירה זוגית 
- בעולמות הקינק
-LOCATION:מרחב אינטימי בתל אביב (המיקום המדויק
-  יימסר לנרשמים)
-DESCRIPTION:בהנחיית טלי זמיר\nסדנה לזוגות ולפר
- טנרים לתרגול תקשורת\, הסכמה\, גבולות ודינ
- מיקות של שליטה והתמסרות.\nhttps://mim21.github.io/inti
- mi-beluz-events/#event-Play-Lab-מעבדת-חקירה-זוגית-בעול
- מות-הקינק-20261228-1930
-URL:https://mim21.github.io/intimi-beluz-events/#event-Play-Lab-%D7%9E%D7%A
- 2%D7%91%D7%93%D7%AA-%D7%97%D7%A7%D7%99%D7%A8%D7%94-%D7%96%D7%95%D7%92%D7%9
- 9%D7%AA-%D7%91%D7%A2%D7%95%D7%9C%D7%9E%D7%95%D7%AA-%D7%94%D7%A7%D7%99%D7%A
- 0%D7%A7-20261228-1930
-END:VEVENT
-BEGIN:VEVENT
 UID:d3bb88ade58506f3c33f9b252a7bab1c@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261228T180000Z
 DTEND:20261228T220000Z
 SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים — ל
@@ -45,21 +26,8 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%
  %94-20261228-2000
 END:VEVENT
 BEGIN:VEVENT
-UID:c944c86ecfdee8bb4e6482ee3b329957@gmail-events
-DTSTAMP:20210113T200258Z
-DTSTART:20261228T183000Z
-DTEND:20261228T203000Z
-SUMMARY:ביודנסה — ריקוד החיים
-LOCATION:הוד השרון
-DESCRIPTION:https://mim21.github.io/gmail-events/#event-ביודנסה-רי
- קוד-החיים-20261228-2030
-URL:https://mim21.github.io/gmail-events/#event-%D7%91%D7%99%D7%95%D7%93%D7
- %A0%D7%A1%D7%94-%D7%A8%D7%99%D7%A7%D7%95%D7%93-%D7%94%D7%97%D7%99%D7%99%D7
- %9D-20261228-2030
-END:VEVENT
-BEGIN:VEVENT
 UID:895d2c6e7c8b0a8977226c9a3502faf1@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261229T180000Z
 DTEND:20261229T200000Z
 SUMMARY:Liora Jerushalmi וצוות — כרבולב — מרחב מחבק 
@@ -77,7 +45,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9B%D7%A8%D7%91%D7%95%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:931c8ddbe085801686074c55bb4c3e23@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261229T180000Z
 DTEND:20261229T201500Z
 SUMMARY:סער אוסטרייכר — ביי לריצוי — סדנת Deep
@@ -95,21 +63,8 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%91%D7%99%D7%99-%D7%9C%D7
  2000
 END:VEVENT
 BEGIN:VEVENT
-UID:e64e31eb1ec28db7393125cc2dac718e@gmail-events
-DTSTAMP:20210113T200258Z
-DTSTART:20261229T180000Z
-DTEND:20261229T200000Z
-SUMMARY:אקסטטיק דאנס השרון — נשים
-LOCATION:הוד השרון
-DESCRIPTION:https://mim21.github.io/gmail-events/#event-אקסטטיק-דא
- נס-השרון-נשים-20261229-2000
-URL:https://mim21.github.io/gmail-events/#event-%D7%90%D7%A7%D7%A1%D7%98%D7
- %98%D7%99%D7%A7-%D7%93%D7%90%D7%A0%D7%A1-%D7%94%D7%A9%D7%A8%D7%95%D7%9F-%D
- 7%A0%D7%A9%D7%99%D7%9D-20261229-2000
-END:VEVENT
-BEGIN:VEVENT
 UID:3ab6403fd1d5af41be8d1aafd4686753@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261230T163000Z
 DTEND:20261230T193000Z
 SUMMARY:גיא צור ולילית צור — נשימה לשנה החדש
@@ -127,7 +82,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%A9%D7%99%D
 END:VEVENT
 BEGIN:VEVENT
 UID:c4c57fcd3cce47a75fcb7c366611585b@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261230T170000Z
 DTEND:20261230T200000Z
 SUMMARY:נעם אנקר ורותם רם — NAIMA — מסע נשי במי
@@ -145,7 +100,7 @@ URL:https://mim21.github.io/merhav-bari/#event-NAIMA-%D7%9E%D7%A1%D7%A2-%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:2131aa3279b19c8e578a25c618333e43@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261231T120000Z
 DTEND:20270101T103000Z
 SUMMARY:שרית ואליאב מייסון\, עמרי מירן וצוות 
@@ -165,7 +120,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A8%D7%99%D7%98%D
 END:VEVENT
 BEGIN:VEVENT
 UID:e16b4f8e4e27ebcf2d59cda16684c209@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261231T120000Z
 DTEND:20261231T140000Z
 SUMMARY:ורד סבאג וערן שטרן — חוזרים לאהבה – 
@@ -184,7 +139,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%97%D7%95%D7%96%D
 END:VEVENT
 BEGIN:VEVENT
 UID:c07a9fdd91c780a8e7eb313a50b7dac6@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261231T170000Z
 DTEND:20261231T210000Z
 SUMMARY:אביב שיטרית — הליכת מלאכים — סדנת רי
@@ -204,7 +159,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9C%D7%99%D7%9B%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:bef0ae2031e871eb9bc50f220ae144f1@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261231T180000Z
 DTEND:20261231T220000Z
 SUMMARY:נפרדים מהשנה באקסטטיק וחיבוק
@@ -221,7 +176,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A0%D7%A4%D7%A8%D7%93%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:862ff886402e42f43c5e92b51466e3a3@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20261231T193000Z
 DTEND:20270101T000000Z
 SUMMARY:Wild Ginger — מאצ׳ ניו נוביייר גוד — ערב ה
@@ -243,7 +198,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%90%D7%A6-%D7%A0%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:391617f8c6847666a8935022b3d84f13@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270101T160000Z
 DTEND:20270101T210000Z
 SUMMARY:שיה ואדרי — WILD WOMEN TEMPLE #2 — מרחב נשי לח
@@ -260,7 +215,7 @@ URL:https://mim21.github.io/merhav-bari/#event-WILD-WOMEN-TEMPLE-2-%D7%9E%D
 END:VEVENT
 BEGIN:VEVENT
 UID:fb175ed4ac0b0c092fdad5ec3d776a0c@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T110000Z
 DTEND:20270102T150000Z
 SUMMARY:Liora Jerushalmi וצוות — שבת מכורבלת — כרבו
@@ -279,7 +234,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A9%D7%91%D7%AA-%D7%9E%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:332d568dbce2350a67f908923fa6d231@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T113000Z
 DTEND:20270102T200000Z
 SUMMARY:ליפז נוי — The THREESOME Experience — גילאי 25–40
@@ -301,7 +256,7 @@ URL:https://mim21.github.io/merhav-bari/#event-The-THREESOME-Experience-%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:0a2449e5b4db05f2e28961f3396cf736@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T150000Z
 DTEND:20270102T190000Z
 SUMMARY:אלון גושן ודודי מיכאל וייסבורט — טקס
@@ -323,27 +278,26 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%98%D7%A7%D7%A1-%D7%9E%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:1be6c60e19b386005d5a00bb514c0852@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T160000Z
 DTEND:20270102T183000Z
 SUMMARY:רותם רם — אהבה במים — סדנה זוגית של מ
  גע אוהב
 LOCATION:בריכה פרטית ליד בנימינה\; כתובת מדוי
  קת תישלח לנרשמים
-DESCRIPTION:בהנחיית רותם רם\nמחיר: 750₪ לזוג | ני
- תן לשלם בשני תשלומים\nסדנה זוגית מונחית ש
- ל מגע אוהב במים חמים\, המשלבת רגש\, משחקיו
- ת\, אירוטיקה\, רוך ואינטימיות. כל זוג מתרג
- ל יחד\; עירום אופציונלי.\nhttps://mim21.github.io/merhav
- -bari/#event-אהבה-במים-סדנה-זוגית-של-מגע-אוהב-20
- 270102-1800
+DESCRIPTION:בהנחיית רותם רם\nמחיר: 750₪ לזוג | הה
+ רשמה מלאה. ניתן לשלם בשני תשלומים.\nהסדנה 
+ ב־2 בינואר מלאה. סדנה זוגית מונחית במים ח
+ מים המשלבת מגע\, משחקיות והרפיה.\nhttps://mim21.g
+ ithub.io/merhav-bari/#event-אהבה-במים-סדנה-זוגית-של-מ
+ גע-אוהב-20270102-1800
 URL:https://mim21.github.io/merhav-bari/#event-%D7%90%D7%94%D7%91%D7%94-%D7
  %91%D7%9E%D7%99%D7%9D-%D7%A1%D7%93%D7%A0%D7%94-%D7%96%D7%95%D7%92%D7%99%D7
  %AA-%D7%A9%D7%9C-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-20270102-1800
 END:VEVENT
 BEGIN:VEVENT
 UID:27a03b8504a88f6a15f3f827362f38a8@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T160000Z
 DTEND:20270102T200000Z
 SUMMARY:תמיר ארז — טקס זימון זוגיות
@@ -358,7 +312,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%98%D7%A7%D7%A1-%
 END:VEVENT
 BEGIN:VEVENT
 UID:ea214b237d21cf8cea644d4fa9a76cb6@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270102T160000Z
 DTEND:20270102T210000Z
 SUMMARY:אדם לביא — בריאת מציאות דרך הגוף – ר
@@ -376,7 +330,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%91%D7%A8%D7%99%D
 END:VEVENT
 BEGIN:VEVENT
 UID:e946b89174f7d905cc8f2421cc2cd6c0@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270104T180000Z
 DTEND:20270104T220000Z
 SUMMARY:אבישג מאיה זלוף — פולי מתכרבלים — פר
@@ -396,7 +350,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A4%D7%95%D7%9C%D7%99-%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:09993641d533b0d675c3f28cc444945c@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270105T160000Z
 DTEND:20270105T193000Z
 SUMMARY:יניב גולד (אוקאס) — ARTS OF LOVE — מחזור ינ
@@ -416,7 +370,7 @@ URL:https://mim21.github.io/merhav-bari/#event-ARTS-OF-LOVE-%D7%9E%D7%97%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:c7d00ed3e9f79fd7333fe078e76888af@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270106T180000Z
 DTEND:20270106T220000Z
 SUMMARY:יצחק — הכרבולייה — מסיבת כרבולים בה
@@ -424,15 +378,15 @@ SUMMARY:יצחק — הכרבולייה — מסיבת כרבולים בה
 LOCATION:סטודיו באזור הדסה עין כרם\; כתובת מדו
  יקת תישלח לנרשמים · ירושלים
 DESCRIPTION:בהנחיית יצחק\nמחיר: 50₪ דמי שמירת מק
- ום | המשך התשלום בדאנה | דמי שמירת המקום מ
- כסים הוצאות ואינם מוחזרים במקרה של איחור
-  או ביטול.\nערב כרבולים ומגע לא-מיני הכולל
-  מעגל פתיחה\, הסכמות וגבולות\, תרגילים מונ
- חים וזמן חופשי למגע לבחירה. ההשתתפות באי
- זון מגדרי וללא עירום\, אלכוהול או משני תו
- דעה\; אין כניסה לאחר תחילת הערב.\nhttps://mim21.gi
- thub.io/merhav-bari/#event-הכרבולייה-מסיבת-כרבולים-ב
- הרי-ירושלים-20270106-2000
+ ום | המשך התשלום בדאנה | הגעה ב־19:30. אין כנ
+ יסה לאחר מעגל הפתיחה. התשלום מראש אינו מו
+ חזר במקרה של איחור או ביטול.\nערב כרבולים 
+ ומגע לא-מיני הכולל מעגל פתיחה\, הסכמות וג
+ בולות\, תרגילים מונחים וזמן חופשי למגע לב
+ חירה. ההשתתפות באיזון מגדרי וללא עירום\, 
+ אלכוהול או משני תודעה\; אין כניסה לאחר תח
+ ילת הערב.\nhttps://mim21.github.io/merhav-bari/#event-הכרבול
+ ייה-מסיבת-כרבולים-בהרי-ירושלים-20270106-2000
 URL:https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9B%D7%A8%D7%91%D7%
  95%D7%9C%D7%99%D7%99%D7%94-%D7%9E%D7%A1%D7%99%D7%91%D7%AA-%D7%9B%D7%A8%D7%
  91%D7%95%D7%9C%D7%99%D7%9D-%D7%91%D7%94%D7%A8%D7%99-%D7%99%D7%A8%D7%95%D7%
@@ -440,7 +394,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%94%D7%9B%D7%A8%D7%91%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:95e9159b499887e9cfad8365067c538f@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270107T140000Z
 DTEND:20270108T140000Z
 SUMMARY:סער וסשה — ריטריט DeepContact — חמשוש ביע
@@ -460,7 +414,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A8%D7%99%D7%98%D7%A8%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:ad45db3ca13ab17a72cd048ece8d2fc2@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270108T080000Z
 DTEND:20270108T100000Z
 SUMMARY:גילי ברקן — Restart — מסע חקירה טנטרי לז
@@ -481,7 +435,7 @@ URL:https://mim21.github.io/merhav-bari/#event-Restart-%D7%9E%D7%A1%D7%A2-%
 END:VEVENT
 BEGIN:VEVENT
 UID:11018facc766da42633b646bf1b502d8@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270109T163000Z
 DTEND:20270109T210000Z
 SUMMARY:חגית (מוהאנה) משאלי וגילי (סננד) אור ב
@@ -503,7 +457,7 @@ URL:https://mim21.github.io/merhav-bari/#event-Winter-Nights-%D7%9E%D7%A7%D
 END:VEVENT
 BEGIN:VEVENT
 UID:8b052197912b6635912b42c3aad9a7bb@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270112T160000Z
 DTEND:20270112T200000Z
 SUMMARY:גילי ברקן וחגית (מוהאנה) משאלי — ANIMA ·
@@ -524,7 +478,7 @@ URL:https://mim21.github.io/merhav-bari/#event-ANIMA-Emotion-Body-Lab-%D7%9
 END:VEVENT
 BEGIN:VEVENT
 UID:722490166bd8fb1703f8ff71be735e57@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270112T183000Z
 DTEND:20270112T203000Z
 SUMMARY:תמר אילן — נוכחות והקשבה דרך מודל הת
@@ -542,7 +496,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%A0%D7%95%D7%9B%D
 END:VEVENT
 BEGIN:VEVENT
 UID:98ac5501c74d48bba7d5ce7af8d3388f@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270114T180000Z
 DTEND:20270114T220000Z
 SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים — ת
@@ -561,7 +515,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:40a959b9136fe2e7a16de6f650851a91@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270121T170000Z
 DTEND:20270122T010000Z
 SUMMARY:Kinky Cats Party — מסיבת קונספט למבוגרים
@@ -579,8 +533,27 @@ URL:https://mim21.github.io/merhav-bari/#event-Kinky-Cats-Party-%D7%9E%D7%A
  1%D7%95%D7%92%D7%A8%D7%99%D7%9D-20270121-1900
 END:VEVENT
 BEGIN:VEVENT
+UID:824e84f3c126ada0d1923685ed0414c0@merhav-bari
+DTSTAMP:20251107T090533Z
+DTSTART:20270121T173000Z
+DTEND:20270121T200000Z
+SUMMARY:רותם רם — אהבה במים — סדנה זוגית של מ
+ גע אוהב
+LOCATION:בריכה פרטית ליד בנימינה\; כתובת מדוי
+ קת תישלח לנרשמים
+DESCRIPTION:בהנחיית רותם רם\nמחיר: 690₪ לזוג בהר
+ שמה מוקדמת לשני המקומות האחרונים במדרגה 
+ זו | 750₪ לזוג במחיר רגיל | ניתן לשלם בשני ת
+ שלומים.\nסדנה זוגית במים חמים המשלבת מגע\,
+  משחקיות והרפיה.\nhttps://mim21.github.io/merhav-bari/#event-
+ אהבה-במים-סדנה-זוגית-של-מגע-אוהב-20270121-1930
+URL:https://mim21.github.io/merhav-bari/#event-%D7%90%D7%94%D7%91%D7%94-%D7
+ %91%D7%9E%D7%99%D7%9D-%D7%A1%D7%93%D7%A0%D7%94-%D7%96%D7%95%D7%92%D7%99%D7
+ %AA-%D7%A9%D7%9C-%D7%9E%D7%92%D7%A2-%D7%90%D7%95%D7%94%D7%91-20270121-1930
+END:VEVENT
+BEGIN:VEVENT
 UID:8084c403e09677600d6ba35033d9eeeb@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270121T190000Z
 DTEND:20270122T010000Z
 SUMMARY:Wild Ginger — ליל קימורים #3 — ערב חברתי
@@ -599,7 +572,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9C%D7%99%D7%9C-%D7%A7%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:49dbd4a4bbc708ef47dbf96de9292f7a@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270123T153000Z
 DTEND:20270123T200000Z
 SUMMARY:חגית משאלי (מוהאנה) ואננדה — Sacred Play –
@@ -616,7 +589,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-Sacred-Play-%D7%A1%D
 END:VEVENT
 BEGIN:VEVENT
 UID:5ed1b44d3c1f18530100ed2241e1006b@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270126T183000Z
 DTEND:20270126T203000Z
 SUMMARY:דפנה גור — לשחרר את הפצע המיני שלי
@@ -632,7 +605,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%9C%D7%A9%D7%97%D
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a150460e4c53636e0ad4b34b2b90ed@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270127T120000Z
 DTEND:20270128T120000Z
 SUMMARY:רותם רם ולירז סיאני לופז — התגלות – 
@@ -648,8 +621,29 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%94%D7%AA%D7%92%D
  D7%95%D7%9D-%D7%91%D7%9E%D7%93%D7%91%D7%A8-20270127-1400
 END:VEVENT
 BEGIN:VEVENT
+UID:f96979b96470fc3d5f67061dd14c6127@merhav-bari
+DTSTAMP:20251107T090533Z
+DTSTART:20270127T150000Z
+DTEND:20270128T140000Z
+SUMMARY:דוד כהן צדק וצוות מסעות הלב — Cosmic Lovers
+  — Love Nights
+LOCATION:מרכז זן גרדן · פרדס חנה
+DESCRIPTION:בהנחיית דוד כהן צדק וצוות מסעות הל
+ ב\nמחיר: 780₪ עד 15.11.2026 | 850₪ עד 10.1.2027 | 920₪ מח
+ יר סופי | הכרטיס כולל סדנאות וטקסים. אוכל 
+ ולינה בתשלום נוסף. לשלושה לילות לאדם\, 150
+ ₪ בקמפינג או במרחב סדנאות\, 712₪ בחדר לשלו
+ שה\, 900₪ בחדר זוגי ללא חלון או 1\,065₪ עם חלו
+ ן.\nארבעה ימים של סדנאות תקשורת\, תנועה וח
+ יבור ליחידים ולזוגות. פתיחת שערים ב־15:00. 
+ השתתפות במפגש הפתיחה חובה.\nhttps://mim21.github.io/
+ merhav-bari/#event-Cosmic-Lovers-Love-Nights-20270127-1700
+URL:https://mim21.github.io/merhav-bari/#event-Cosmic-Lovers-Love-Nights-20
+ 270127-1700
+END:VEVENT
+BEGIN:VEVENT
 UID:27877c7266aa0d4502cd29f8f2f4be0a@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270128T180000Z
 DTEND:20270128T220000Z
 SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים — ל
@@ -669,7 +663,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:8400f3f2501dd9dc429205ae4c082c90@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270129T080000Z
 DTEND:20270129T150000Z
 SUMMARY:סשה בלבין ואביגיל רות לב — פופ טנטרה 
@@ -691,7 +685,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A4%D7%95%D7%A4-%D7%98%D7
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd4dfcfd65219d93686d491b28485ab@gmail-events
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270201T160000Z
 DTEND:20270201T193000Z
 SUMMARY:יניב גולד אוקאס וצוות מנחות ומנחים —
@@ -713,8 +707,28 @@ URL:https://mim21.github.io/gmail-events/#event-Arts-of-Love-%D7%A7%D7%95%D
  7%94%D7%91%D7%94-%D7%9E%D7%97%D7%96%D7%95%D7%A8-5-20261130-1800
 END:VEVENT
 BEGIN:VEVENT
+UID:b5f9aa15293e5387f1bb2af5608ea146@merhav-bari
+DTSTAMP:20251107T090533Z
+DTSTART:20270203T183000Z
+DTEND:20270203T230000Z
+SUMMARY:יצחק — Slow The Fuck Down 2 — סדנת האטה וחיבו
+ ר
+LOCATION:אזור ירושלים\, מיקום מדויק יישלח לנר
+ שמים
+DESCRIPTION:בהנחיית יצחק\nמחיר: 150₪ בתשלום מראש
+  | החזר מלא בביטול עד 72 שעות מראש. אין החזר
+  על אי־הגעה או איחור למעגל הפתיחה.\nערב מו
+ נחה של האטה\, הקשבה וחיבור. הגעה ב־20:00\, נע
+ ילת דלתות במעגל הפתיחה ב־20:30.\nhttps://mim21.github
+ .io/merhav-bari/#event-Slow-The-Fuck-Down-2-סדנת-האטה-וחיבור
+ -20270203-2030
+URL:https://mim21.github.io/merhav-bari/#event-Slow-The-Fuck-Down-2-%D7%A1%
+ D7%93%D7%A0%D7%AA-%D7%94%D7%90%D7%98%D7%94-%D7%95%D7%97%D7%99%D7%91%D7%95%
+ D7%A8-20270203-2030
+END:VEVENT
+BEGIN:VEVENT
 UID:a2b218ac7276078b87ad3002b2cc2208@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270204T190000Z
 DTEND:20270205T010000Z
 SUMMARY:Wild Ginger — קלפים נגד הצניעות #2 — ערב מש
@@ -736,7 +750,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%A7%D7%9C%D7%A4%D7%99%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:9261657fa06d60e163d9808ba7769dba@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270211T180000Z
 DTEND:20270211T220000Z
 SUMMARY:אבישג מאיה זלוף — מסיבת כירבולים — פ
@@ -755,7 +769,7 @@ URL:https://mim21.github.io/merhav-bari/#event-%D7%9E%D7%A1%D7%99%D7%91%D7%
 END:VEVENT
 BEGIN:VEVENT
 UID:b18e52db54a0c140b998fcac9de37947@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270216T183000Z
 DTEND:20270216T203000Z
 SUMMARY:אסנת לביא — יסוד האש מול יסוד האדמה ש
@@ -775,7 +789,7 @@ URL:https://mim21.github.io/intimi-beluz-events/#event-%D7%99%D7%A1%D7%95%D
 END:VEVENT
 BEGIN:VEVENT
 UID:0da9141ebc306793f59630dc3e162ac3@merhav-bari
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART:20270305T100000Z
 DTEND:20270305T150000Z
 SUMMARY:גילי ברקן — Restart — ריטריט טנטרה לזוג
@@ -797,7 +811,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:944bf96de9226ae2e89b09050c924661e115abb50ca249f68f09034115f118e3@body-e
  vents
-DTSTAMP:20210113T200258Z
+DTSTAMP:20251107T090533Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:יניב גולד (אוקאס)\, שרון רלוי וצוות מנ
